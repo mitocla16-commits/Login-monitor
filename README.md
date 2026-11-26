@@ -127,4 +127,4 @@ Development is tracked with Git, with small commits describing each change. Mile
 
 ## Author
 
-Fernando, University of Sunderland. [Module name and code]
+Fernando, University of Sunderland. CET2007
