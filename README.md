@@ -90,12 +90,16 @@ The file must contain an array of login records:
 | `InputValidator.cs` | Validated console input (menu choices, text, IP addresses) |
 | `LoginAttempt.cs` | A single login attempt (username, timestamp, IP, result) |
 | `LoginDataLoader.cs` | Reads and validates the JSON file |
-| `SecurityAnalyser.cs` | Applies the three security rules and returns alerts |
+| `SecurityAnalyser.cs` | Runs each security rule and collects the alerts |
 | `SecurityAlert.cs` | A flagged item with its type, subject, reason and evidence |
 | `LoginDataService.cs` | Searching and sorting of login attempts |
 | `SortCriteria.cs` | Enum of sort options (username, date/time, failed count) |
 | `ReportGenerator.cs` | Builds the text of the security report |
 | `EventLogger.cs` | Writes analysis results to the text log |
+| `HighIPActivityRule.cs` | Rule: more than 10 attempts from the same IP address |
+| `ISecurityRule.cs` | Interface that every security rule implements (Evaluate) |
+| `SuccesAfterFailureRule.cs` | Rule: successful login after 3 or more failures in a row |
+| `RepeatedFailureRule.cs` | Rule: 3 or more failed attempts for the same user |
 
 ## Testing with the sample data
 
