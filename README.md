@@ -119,11 +119,19 @@ To test malformed JSON, remove the final `]` from either file and load it.
 
 ## UML diagrams
 
-The design was planned with UML before coding. Add the diagrams here:
+The design was planned with UML before coding. The class diagram shows the `ISecurityRule` interface and the three rule classes that implement it.
 
-- Use case diagram: `docs/use-case.png`
-- Class diagram: `docs/class-diagram.png`
-- Sequence diagram (analyse login activity): `docs/sequence-diagram.png`
+### Class diagram
+
+![Class diagram](docs/class-diagram.png)
+
+### Sequence diagram: analyse login activity and view the report
+
+![Sequence diagram - analyse](docs/seq-analyse.png)
+
+### Sequence diagram: load login data
+
+![Sequence diagram - load](docs/seq-load.png)
 
 ## Version control
 
