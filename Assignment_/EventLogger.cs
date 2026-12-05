@@ -22,7 +22,7 @@ namespace Assignment_
 
             if (alerts == null || alerts.Count == 0)
             {
-                sb.AppendLine("No suspicious activities");
+                sb.AppendLine("No suspicious activities.");
             }
             else
             {
